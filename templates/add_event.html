@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Event<span>Hub.</span></div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/add-event">Add Event</a>
+        <a href="/my-events">My Registrations</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1 class="page-heading">Create New Event</h1>
+    <p class="subtitle">Fill in the details to publish your event.</p>
+
+    <div class="form-card">
+
+        <form method="POST">
+
+            <div class="form-group">
+                <label>Event Title</label>
+                <input type="text" name="title" placeholder="Enter event title" required>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea name="description" placeholder="Describe your event"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Event Date</label>
+                <input type="date" name="event_date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Venue</label>
+                <input type="text" name="venue" placeholder="Enter event venue" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Create Event</button>
+            <a href="/" class="btn btn-light">Cancel</a>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

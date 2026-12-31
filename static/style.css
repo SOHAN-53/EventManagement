@@ -1,0 +1,253 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080B12;
+    color: #FFFFFF;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #111827;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #263449;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.logo span {
+    color: #2563EB;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #D1D5DB;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3B82F6;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+.page-heading {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #9CA3AF;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #2563EB;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1D4ED8;
+}
+
+.btn-danger {
+    background: #DC2626;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #B91C1C;
+}
+
+.btn-light {
+    background: #263449;
+    color: white;
+}
+
+.btn-light:hover {
+    background: #37465E;
+}
+
+/* EVENT GRID */
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* EVENT CARD */
+.event-card {
+    background: #111827;
+    border: 1px solid #263449;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563EB;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.12);
+}
+
+.event-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    color: #AAB4C5;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.event-info {
+    color: #FFFFFF !important;
+    font-size: 14px;
+}
+
+.event-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* FORMS */
+.form-card {
+    max-width: 600px;
+    background: #111827;
+    border: 1px solid #263449;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #D1D5DB;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border-radius: 7px;
+    border: 1px solid #37465E;
+    background: #080B12;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2563EB;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* REGISTRATION CARDS */
+.registration-card {
+    background: #111827;
+    border: 1px solid #263449;
+    border-left: 4px solid #2563EB;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.registration-card h3 {
+    margin-bottom: 12px;
+}
+
+.registration-card p {
+    color: #AAB4C5;
+    margin-top: 7px;
+}
+
+/* EMPTY STATE */
+.empty-state {
+    background: #111827;
+    border: 1px dashed #37465E;
+    border-radius: 12px;
+    padding: 45px 20px;
+    text-align: center;
+    color: #9CA3AF;
+    margin-top: 25px;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .page-heading {
+        font-size: 26px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+}

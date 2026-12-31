@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Registrations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Event<span>Hub.</span></div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/add-event">Add Event</a>
+        <a href="/my-events">My Registrations</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1 class="page-heading">My Registrations</h1>
+    <p class="subtitle">Here are the events you have registered for.</p>
+
+    {% if registrations %}
+
+        {% for registration in registrations %}
+        <div class="registration-card">
+
+            <h3>{{ registration.title }}</h3>
+
+            <p><strong>Name:</strong> {{ registration.name }}</p>
+            <p><strong>Mobile Number:</strong> {{ registration.phone }}</p>
+
+        </div>
+        {% endfor %}
+
+    {% else %}
+
+        <div class="empty-state">
+            <h2>No Registrations Yet</h2>
+            <p>You haven't registered for any events.</p>
+            <br>
+            <a href="/" class="btn btn-primary">Explore Events</a>
+        </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
